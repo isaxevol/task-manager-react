@@ -1,51 +1,37 @@
-# 📋 Task Manager App
+# task-manager-react
 
-A personal productivity web application built with **React.js** that helps users organize their daily tasks, track goals, and visualize their progress.
+A web app for managing personal tasks and tracking productivity. I built this to have a simple way to organize what I need to do day to day without overcomplicating things.
 
----
+## What it does
 
-## 🚀 Features
+- Add, edit and delete tasks
+- Mark tasks as done or pending
+- Organize tasks by category
+- Filter by status so you can focus on what's left
+- Works on mobile and desktop
 
-- ✅ Create, edit and delete tasks
-- - 📂 Organize tasks by category or priority
-  - - 📊 Progress tracking dashboard
-    - - 🔍 Filter tasks by status (pending / completed)
-      - - 📱 Responsive design — works on mobile and desktop
-        - - ⚡ Fast and lightweight interface
-         
-          - ---
+## Built with
 
-          ## 🛠️ Tech Stack
+- React.js
+- React Hooks (useState, useEffect)
+- CSS Modules
+- Local Storage for data persistence
 
-          | Technology | Usage |
-          |---|---|
-          | React.js | Frontend UI & components |
-          | React Hooks | State management (useState, useEffect) |
-          | CSS3 | Styling and responsive layout |
-          | LocalStorage | Data persistence |
+## How to run it
 
-          ---
+```bash
+git clone https://github.com/isaxevol/task-manager-react.git
+cd task-manager-react
+npm install
+npm start
+```
 
-          ## 📸 Screenshots
+Then open http://localhost:3000 in your browser.
 
-          > Coming soon — app currently in final development phase.
-          >
-          > ---
-          >
-          > ## 💬 About the Project
-          >
-          > This app was built as a personal project to solve a real need: having a simple, clean tool to manage daily tasks and stay productive. The goal was to keep the interface minimal and intuitive while covering all essential task management features.
-          >
-          > ---
-          >
-          > ## 👨‍💻 Author
-          >
-          > **Isaac Montoya**
-          > - GitHub: [@isaxevol](https://github.com/isaxevol)
-          > - - Location: Honduras 🇭🇳
-          >  
-          >   - ---
-          >
-          > ## 📅 Status
-          >
-          > > 🔧 **In development** — final adjustments before launch.
+## Status
+
+Still working on it. The core features are done but I plan to add user authentication and a backend with Node.js and PostgreSQL later on.
+
+## About
+
+Made by Isaac Montoya. I'm a self-taught full stack developer from Honduras. Feel free to reach out if you want to collaborate or have questions.
